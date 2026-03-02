@@ -68,3 +68,10 @@ searchBtn.addEventListener('click', () => {
     searchCountry(countryName);
 });
 
+// Enter key support
+countryInput.addEventListener('keypress', function(event) {
+    if (event.key === 'Enter') {
+        searchCountry(countryInput.value.trim());
+    }
+});
+
